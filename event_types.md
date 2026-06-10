@@ -1,0 +1,1 @@
+sale,return,transfer,adjustment

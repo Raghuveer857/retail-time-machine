@@ -1,0 +1,8 @@
+pyspark
+pandas
+fastapi
+uvicorn
+kafka-python
+delta-spark
+pytest
+sqlalchemy

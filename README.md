@@ -1,1 +1,1 @@
-# retail-time-machine
+# Retail Time Machine - Historical Inventory Replay System

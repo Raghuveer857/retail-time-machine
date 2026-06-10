@@ -1,0 +1,1 @@
+def get_inventory_snapshot(): return {}
